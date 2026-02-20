@@ -1,0 +1,7 @@
+name = "DualNumbers"
+uuid = "a004071e-125b-4cd1-bef0-c244ce644dfe"
+authors = ["google-labs-jules[bot] <161369871+google-labs-jules[bot]@users.noreply.github.com>"]
+version = "0.1.0"
+
+[deps]
+Test = "8dfed614-e22c-5e08-85e1-65c5234f0b40"
